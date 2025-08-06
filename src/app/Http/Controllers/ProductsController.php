@@ -59,4 +59,9 @@ class ProductsController extends Controller
 
         return response()->json(['success' => true]);
     }
+
+    public function dashboard()
+    {
+        return view('dashboard');
+    }
 }

@@ -20,3 +20,4 @@ Route::get('/', function () {
 
 Route::resource('products', ProductsController::class);
 Route::post('products/savemodal', [ProductsController::class, 'savemodal']);
+Route::get('dashboard', [ProductsController::class, 'dashboard']);
